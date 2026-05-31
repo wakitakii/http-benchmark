@@ -1,0 +1,12 @@
+{
+  "name": "http-benchmark",
+  "version": "1.0.0",
+  "description": "Simple HTTP benchmarking tool",
+  "main": "benchmark.js",
+  "scripts": {
+    "start": "node benchmark.js"
+  },
+  "keywords": ["http", "benchmark", "performance"],
+  "author": "wakitakii",
+  "license": "BSD-3-Clause"
+}
